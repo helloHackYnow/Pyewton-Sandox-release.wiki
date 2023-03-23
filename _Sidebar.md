@@ -8,7 +8,7 @@
 * [Nom](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Nom)
 * [Couleur](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Couleur)
 * [Opacité](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Opacit%C3%A9)
-* [Masse]()
+* [Masse](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Masse)
 * [Taille]()
 * [Position de départ]()
 * [Vélocité de départ]()  
