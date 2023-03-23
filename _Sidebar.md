@@ -7,11 +7,11 @@
 ### Propriétés des corps
 * [Nom](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Nom)
 * [Couleur](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Couleur)
-* [Opacité](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Opacit%C3%A9)
+* [Opacité](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Opacite)
 * [Masse](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Masse)
 * [Taille](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Taille)
-* [Position de départ](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Position-de-d%C3%A9part)
-* [Vélocité de départ](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/V%C3%A9locit%C3%A9-de-d%C3%A9part)  
+* [Position de départ](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Position-de-depart)
+* [Vélocité de départ](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Velocite-de-depart)  
 
 ### Paramètres de la simulation
 * [Affichage]()
