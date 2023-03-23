@@ -6,7 +6,7 @@ Les masses peuvent être indiquées en utilisant une notation scientifique:
 > Ex : 1 000 000 000 -> 1E+9
 
 ### Conseils
-* Dû aux limites de précisions sur les très grand nombre en python, les masses trop importantes peuvent se retrouver légèrement modifiées : 
+* Dû aux limites de précisions sur les très grands nombres en python, les masses trop importantes peuvent se retrouver légèrement modifiées : 
    > La masse du soleil : 
    >> Valeur entrée : 1,988E+30  
    >> Valeur retenue par le programme : 1988000000000000042908333899776 
