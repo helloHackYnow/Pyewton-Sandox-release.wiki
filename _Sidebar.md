@@ -7,7 +7,7 @@
 ### Propriétés des corps
 * [Nom](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Nom)
 * [Couleur](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Couleur)
-* [Opacité]()
+* [Opacité](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Opacit%C3%A9)
 * [Masse]()
 * [Taille]()
 * [Position de départ]()
