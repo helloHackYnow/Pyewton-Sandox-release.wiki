@@ -11,5 +11,14 @@
 * [Masse]()
 * [Taille]()
 * [Position de départ]()
-* [Vélocité de départ]()
+* [Vélocité de départ]()  
+
+### Paramètres de la simulation
+* [Affichage]()
+* [Simulation]()
+* [Marqueurs]()
+* [Effets]()
+   
+
+ 
 
