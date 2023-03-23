@@ -11,4 +11,5 @@
 * [Masse]()
 * [Taille]()
 * [Position de départ]()
+* [Vélocité de départ]()
 
