@@ -5,7 +5,7 @@
 * [Tutoriel](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Turoriel)  
 
 ### Propriétés des corps
-* [Nom]()
+* [Nom](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Nom)
 * [Couleur]()
 * [Opacité]()
 * [Masse]()
