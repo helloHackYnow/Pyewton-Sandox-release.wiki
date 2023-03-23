@@ -11,4 +11,4 @@ Les masses peuvent être indiquées en utilisant une notation scientifique:
    >> Valeur entrée : 1,988E+30  
    >> Valeur retenue par le programme : 1988000000000000042908333899776 
  
-   Ces imprécisions sont cependant suffisamment légères à l'échelle de corps comme le soleil pour ne pas influer le résultat
+   Ces imprécisions sont cependant suffisamment légères à l'échelle de corps comme le soleil pour ne pas influer sur le résultat.
