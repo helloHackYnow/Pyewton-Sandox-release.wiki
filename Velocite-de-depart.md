@@ -1,6 +1,6 @@
 ### Définition
 L'attribut vélocité de départ (ou vitesse de départ) d'un corps défini la valeur des composantes x et y de son vecteur vitesse (exprimé en m/s).
-Il possède donc deux composantes : une vitesse x et une vitesse y.
+Il possède donc deux composantes : une vitesse sur l'axe x et une vitesse su l'axe y.
 
 Les vitesse peuvent être indiquées en utilisant une notation scientifique: 
 > Ex : 40 000 -> 4E+4
