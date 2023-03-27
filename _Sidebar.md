@@ -14,10 +14,10 @@
 * [Vélocité de départ](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Velocite-de-depart)  
 
 ### Paramètres de la simulation
-* [Affichage]()
-* [Simulation]()
-* [Marqueurs]()
-* [Effets]()
+* [Affichage](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Affichage)
+* [Simulation](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Simulation)
+* [Marqueurs](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Marqueurs)
+* [Effets](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Effets)
    
 
  
