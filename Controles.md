@@ -1,4 +1,4 @@
-Lors de l'éxécution de la simulation, l'utilisateur peut interagir avec la simulation au moyen de touch auxquelles ont été attribuées des actions spécifiques.
+Lors de l’exécution de la simulation, l'utilisateur peut interagir avec la simulation
 
 ## Contrôles liés à la souris :  
 
@@ -20,7 +20,7 @@ Lors de l'éxécution de la simulation, l'utilisateur peut interagir avec la sim
 ***  
   
 
-## Controles liés au clavier :
+## Contrôles liés au clavier :
 * ### La touche "échap" :
   * Permet de quitter la simulation. Particulièrement utile en plein-écran.
 #
@@ -33,7 +33,7 @@ Lors de l'éxécution de la simulation, l'utilisateur peut interagir avec la sim
 #
 * ### La touche "v" :
   * Permet de normaliser les visualisations des forces.  
-  Toutes les forces sont transformées de sorte que la plus grandes mesure le tiers de la diagonale de l'écran.
+  Tous les segments représentants les forces sont transformés de sorte que le plus grande mesure le tiers de la diagonale de l'écran.
 #
 * ### La touche "flèche du haut" :
   * Permet de zoomer.
