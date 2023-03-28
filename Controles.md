@@ -32,8 +32,8 @@ Lors de l’exécution de la simulation, l'utilisateur peut interagir avec la si
   Ne fonctionne pas la vue est centrée sur un corps.  
 #  
 * ### La touche "v" :
-  * Permet de normaliser les visualisations des forces.  
-  Toutes les forces sont transformées de sorte que la plus grandes mesure le tiers de la diagonale de l'écran.  
+  * Permet de normaliser les segments représentants des forces.  
+  Toutes les segments sont transformées de sorte que le plus grand mesure le tiers de la diagonale de l'écran.  
 #  
 * ### La touche "flèche du haut" :
   * Permet de zoomer.  
