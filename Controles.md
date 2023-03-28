@@ -1,4 +1,4 @@
-Lors de l'éxécution de la simulation, l'utilisateur peut interagir avec la simulation au moyen de touch auxquelles ont été attribuées des actions spécifiques.
+Lors de l’exécution de la simulation, l'utilisateur peut interagir avec la simulation
 
 ## Contrôles liés à la souris :  
 
@@ -20,7 +20,7 @@ Lors de l'éxécution de la simulation, l'utilisateur peut interagir avec la sim
 ***  
   
 
-## Controles liés au clavier :
+## Contrôles liés au clavier :
 * ### La touche "échap" :
   * Permet de quitter la simulation. Particulièrement utile en plein-écran.  
 #  
