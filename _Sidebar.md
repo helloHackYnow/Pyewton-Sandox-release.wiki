@@ -20,7 +20,7 @@
 * [Effets](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Effets)
 
 ### Utilisation
-* [Interactions - Simulation](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Controles---Simulation)
+* [Interactions - Simulation](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Interactions---Simulation)
 * [Interactions - Éditeur de paramètres](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Controles---Simulation)
 
  
