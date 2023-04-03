@@ -21,7 +21,7 @@
 
 ### Utilisation
 * [Interactions - Simulation](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Interactions---Simulation)
-* [Interactions - Éditeur de paramètres](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Controles---Simulation)
+* [Interactions - Éditeur de paramètres](https://github.com/helloHackYnow/Pyewton-Sandox-release/wiki/Interactions-Simulation)
 
  
 
