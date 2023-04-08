@@ -34,8 +34,9 @@ Nous appelons "menu de gauche" la partie suivante de l'interface :
 
 ## Le cadre de prévisualisation : 
 Nous appelons "cadre de prévisualisation" la partie suivante de l'interface : 
- ![Cadre de prévisualisation](https://github.com/helloHackYnow/Pyewton-Sandox-release/blob/main/Assets/Documentation/preview_canvas.png) 
+ ![Cadre de prévisualisation](https://github.com/helloHackYnow/Pyewton-Sandox-release/blob/main/Assets/Documentation/preview_canvas.png)   
 L'utilisateur peut interagir avec le cadre de prévisualisation des manières suivantes :    
 * Glisser déposer un corps pour modifier sa position de départ.
 * Glisser déposer la flèche d'un corps pour modifier sa vitesse de départ.
 * Double-clique sur un corps pour éditer ses paramètres.
+
