@@ -5,7 +5,7 @@ Il possède donc deux composantes : une vitesse sur l'axe x et une vitesse su l'
 Les vitesses peuvent être indiquées en utilisant une notation scientifique: 
 > Ex : 40 000 -> 4E+4
 
-### Conseils
+### Remarques :  
 * Les limites de précisions sur les grand nombres en python ne sont ici pas un problème.  
    En effet, notre programme ne peut pas représenter les effets que peuvent avoir les vitesses relativistes sur les trajectoires des corps.  
 
