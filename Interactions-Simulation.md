@@ -2,7 +2,11 @@ Vous trouverez ci-dessous les différentes façon d'interagir avec l'éditeur de
 
 Au lancement, le programme devrait présenter un interface semblable à celle-ci :  
 
-![Interface de départ](https://github.com/helloHackYnow/Pyewton-Sandox-release/blob/main/Assets/Documentation/basic_interface.png)
+![Interface de départ](https://github.com/helloHackYnow/Pyewton-Sandox-release/blob/main/Assets/Documentation/basic_interface.png)  
+
+Après avoir chargé une configuration, l'interface devrait être semblable à celle-ci : 
+
+![Interface avec config](https://github.com/helloHackYnow/Pyewton-Sandox-release/blob/main/Assets/Documentation/loaded_interface.png) 
 
 ## La barre des menus :  
 Nous appelons "barre des menus" la partie suivante de l'interface :  
