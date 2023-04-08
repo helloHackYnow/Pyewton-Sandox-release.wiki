@@ -9,9 +9,9 @@ Pyewton Sandbox est organisé en deux programmes distincts :
 Pour lancer le programme, simplement lancer ````main.py```` dans le répertoire principal du projet.
 Pour ce faire : 
 * Naviguer jusqu'au répertoire du projet
-````
-cd C:\repertoire\du\projet\Pyewton_Sandbox
-````
+   ````
+   cd C:\repertoire\du\projet\Pyewton_Sandbox
+   ````
 * Executer la commande suivante : 
 ````
 py main.py
