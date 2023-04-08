@@ -11,3 +11,13 @@ Nous appelons "barre des menus" la partie suivante de l'interface :
 * La section "Fichier" permet les actions suivantes:  
   * ``Nouvelle configuration`` : Créé un fichier de configuration vide.
   * ``Ouvrir configuration`` : Permet d'ouvrir un fichier de configuration au format ``.json``.
+  * ``Enregistrer`` : Sauvegarde les modifications apportées à la configuration dans son fichier d'origine.
+  * ``Enregistrer sous`` : Sauvegarde les modifications apportées à la configuration dans un nouveau fichier.  
+
+* La section "Application" permet les actions suivantes : 
+  * ``Thème de l'application`` : Permet de changer l'aspect de l'interface.
+  * ``Recharger l'application`` : Redémarre entièrement l'application en sauvegardant son état actuel dans un fichier temporaire.  
+
+## Le menu de gauche : 
+Nous appelons "menu de gauche" la partie suivante de l'interface :  
+
