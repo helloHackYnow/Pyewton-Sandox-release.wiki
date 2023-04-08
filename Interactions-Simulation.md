@@ -29,5 +29,6 @@ Nous appelons "menu de gauche" la partie suivante de l'interface :
 
 * Les boutons du menu déroulant permettent d'éditer les propriétés des corps associés aux boutons.
 * Le bouton ``Ajouter un corps`` permet de créer un corps et d'éditer ses propriétés.
-* Le bouton ![paramètres](https://github.com/helloHackYnow/Pyewton-Sandox-release/blob/main/Assets/Documentation/settings.png) permet de
+* Le bouton ![paramètres](https://github.com/helloHackYnow/Pyewton-Sandox-release/blob/main/Assets/Documentation/settings.png) permet d'ouvrir l'éditeur des paramètres de la simulation.
+* Le bouton ``start`` permet de lancer la simulation avec les paramètres actuels.
 
