@@ -32,3 +32,9 @@ Nous appelons "menu de gauche" la partie suivante de l'interface :
 * Le bouton ![paramètres](https://github.com/helloHackYnow/Pyewton-Sandox-release/blob/main/Assets/Documentation/settings.png) permet d'ouvrir l'éditeur des paramètres de la simulation.
 * Le bouton ``start`` permet de lancer la simulation avec les paramètres actuels.
 
+## Le cadre de prévisualisation : 
+Nous appelons "cadre de prévisualisation" la partie suivante de l'interface : 
+ ![Cadre de prévisualisation](https://github.com/helloHackYnow/Pyewton-Sandox-release/blob/main/Assets/Documentation/preview_canvas.png)  
+* Glisser déposer un corps pour modifier sa position de départ.
+* Glisser déposer la flèche d'un corps pour modifier sa vitesse de départ.
+* Double-clique sur un corps pour éditer ses paramètres.
