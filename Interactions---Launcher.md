@@ -1,1 +1,0 @@
-Interactions - Editeur de paramètres
