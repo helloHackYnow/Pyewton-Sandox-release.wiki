@@ -5,7 +5,7 @@ Cette masse influe sur les forces exercées par le corps sur les autres.
 Les masses peuvent être indiquées en utilisant une notation scientifique: 
 > Ex : 1 000 000 000 -> 1E+9
 
-### Conseils
+### Remarques :  
 * Dû aux limites de précisions sur les très grands nombres en python, les masses trop importantes peuvent se retrouver légèrement modifiées : 
    > La masse du soleil : 
    >> Valeur entrée : 1,988E+30  
