@@ -5,7 +5,7 @@ Il possède donc deux composantes : une distance x et une distance y.
 Les distance peuvent être indiquées en utilisant une notation scientifique: 
 > Ex : 150 000 000 000 -> 150E+9
 
-### Conseils
+### Remarques :  
 * Dû aux limites de précisions sur les très grands nombres en python, les distances trop importantes peuvent se retrouver légèrement modifiées : 
    > La distance terre/soleil : 
    >> Valeur entrée : x = 0, y = 150E+9
