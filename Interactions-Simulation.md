@@ -1,1 +1,4 @@
-Vous trouverez ci-dessous les différentes façon d'interagir avec l'éditeur de paramètres
+Vous trouverez ci-dessous les différentes façon d'interagir avec l'éditeur de paramètres.  
+
+Au lancement, le programme devrait présenter un interface semblable à celle-ci :  
+![Interface de départ](https://github.com/helloHackYnow/Pyewton-Sandox-release/blob/main/Assets/Documentation/basic_interface.png)
