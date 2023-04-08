@@ -27,3 +27,7 @@ Nous appelons "menu de gauche" la partie suivante de l'interface :
 
 ![Menu de gauche](https://github.com/helloHackYnow/Pyewton-Sandox-release/blob/main/Assets/Documentation/left_menu.png) 
 
+* Les boutons du menu déroulant permettent d'éditer les propriétés des corps associés aux boutons.
+* Le bouton ``Ajouter un corps`` permet de créer un corps et d'éditer ses propriétés.
+* Le bouton ![Menu de gauche](https://github.com/helloHackYnow/Pyewton-Sandox-release/blob/main/Assets/Documentation/left_menu.png) permet de
+
