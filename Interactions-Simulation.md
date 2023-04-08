@@ -25,3 +25,5 @@ Nous appelons "barre des menus" la partie suivante de l'interface :
 ## Le menu de gauche : 
 Nous appelons "menu de gauche" la partie suivante de l'interface :  
 
+![Menu de gauche](https://github.com/helloHackYnow/Pyewton-Sandox-release/blob/main/Assets/Documentation/left_menu.png) 
+
